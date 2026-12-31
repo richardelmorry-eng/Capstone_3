@@ -126,12 +126,12 @@ The video walks through all four required charts, a filter interaction, how I cl
 
 ## Project Files
 
-- `Elmorry_capstone3.pbix`: the Power BI report
-- `Capstone3_Sample_Sales.xlsx`: source sales data
-- `book_list.txt`: book titles and authors
-- `Elmorry_capstone3_presentation.pptx`: slides for the in-class presentation
-- `Elmorry_capstone3_video.mp4`: recorded walkthrough
-- `README.md`: project overview, findings and recommendation
+- [Elmorry_capstone3.pbix](Elmorry_capstone3.pbix): the Power BI report
+- [Capstone3_Sample_Sales.xlsx](Capstone3_Sample_Sales.xlsx): source sales data
+- [book_list.txt](book_list.txt): book titles and authors
+- [Elmorry_capstone3_presentation.pptx](Elmorry_capstone3_presentation.pptx): slides for the in-class presentation
+- [Elmorry_capstone3_video.mp4](Elmorry_capstone3_video.mp4): recorded walkthrough
+- [README.md](README.md): project overview, findings and recommendation
 
 ## How to Open
 
